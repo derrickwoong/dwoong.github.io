@@ -8,7 +8,7 @@
 - Used 3 KPIs to identify market opportunities and actionable insights including which customer markets to target based on customer activity.
 
 ## Education
-**University at Buffalo, SG | (_August 2022 - 2026_)** <br/>
+**University at Buffalo, SG | (_August 2022 - Jun 2026_)** <br/>
 _B.A., Economics_
 
 **Nanyang Polytechnic, SG | (_May 2016 - May 2019_)** <br/>
