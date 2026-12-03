@@ -1,7 +1,6 @@
 # Data Portfolio
 #### Technical Skills: SQL, R, Tableau
-#### My current goal is to be a certified Microsoft Power BI Data Analyst by passing the PL-300 exam by the end of 2024! 
-## Data Projects
+
 ### Customer Market Analysis - Google DA Certificate Capstone
 [[ Documentation ]](https://github.com/derrickwoong/dwoong.github.io/tree/main/assets/docs/divvy_documentation.pdf)  [[ Dataset ]](https://github.com/derrickwoong/dwoong.github.io/tree/main/assets/datasets/divvy)<br/>
 - Analyzed customer behaviors using SQL to identify potential customer conversion opportunities.
@@ -9,7 +8,7 @@
 - Used 3 KPIs to identify market opportunities and actionable insights including which customer markets to target based on customer activity.
 
 ## Education
-**University at Buffalo, SG | (_August 2022 - Present_)** <br/>
+**University at Buffalo, SG | (_August 2022 - 2026_)** <br/>
 _B.A., Economics_
 
 **Nanyang Polytechnic, SG | (_May 2016 - May 2019_)** <br/>
